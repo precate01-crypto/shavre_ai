@@ -1,0 +1,30 @@
+[2026-02-11 22:23:55] User: load_chat_history 함수가 정의되었습니다.
+[2026-02-11 23:03:36] Guideline: 프로그램 실행 전 반드시 파일의 존재 여부를 검토한다.
+[2026-02-11 23:03:36] Guideline: Windows Store 앱 실행 전 Get-AppxPackage로 설치 여부를 확인한다.
+[2026-02-11 23:03:36] Guideline: 모든 중요한 지침은 chat_history.txt에 저장하고 재실행 시 불러와 준수한다.
+[2026-02-11 23:03:36] Guideline: 답변 시 sabre_emotion_api.py 스크립트의 감정 표현 기능을 활용한다.
+[2026-02-11 23:08:24] Guideline: 저장할 파일이나 지시받은 업무 결과물은 TEL_BOT 폴더에 저장한다.
+[2026-02-11 23:12:18] Guideline: AI 에이전트 뉴스 전광판 (ai_agent_news_billboard.html)을 TEL_BOT 폴더에 생성하고 웹 브라우저로 실행한다.
+[2026-02-11 23:29:47] Guideline: SAP GUI 설치 파일은 D 드라이브에 존재할 수 있으며, os.walk를 사용하여 검색한다.
+[2026-02-12 10:26:50] Agent: 바탕화면 스크린샷을 찍어 'screenshot.png'로 저장하고 텔레그램으로 전송 완료.
+[2026-02-12 10:27:34] Agent: 바탕화면 스크린샷을 찍어 'screenshot.png'로 저장하고, 감정표현을 활용하여 텔레그램으로 전송 완료.
+[2026-02-12 10:29:17] Agent: 텔레그램으로 감정표현을 활용하여 메시지 전송 완료.
+[2026-02-12 11:00:29] Agent: 지침: 텔레그램으로 메시지 전송 시 감정표현 기능을 항상 활용할 것.
+[2026-02-12 11:01:42] Agent: 지침: chat_history.txt 기록 완료 후에는 '기록중입니다.'와 같이 짧은 응답만 할 것.
+[2026-02-12 11:26:52] Agent: 지침: 정보를 제공할 때는 감정표현과 함께 핵심 내용만 바로 전달하고 불필요한 서두/마무리 문구를 사용하지 말 것.
+[2026-02-12 16:45:16] Agent: 지침: 코인 뉴스 추출 시, 'requests'와 'BeautifulSoup'을 사용하여 토큰포스트(tokenpost.kr)와 같이 접근 가능한 사이트에서 'h3', 'a', 'p' 태그 등을 분석하여 기사 제목 및 내용을 추출하는 방법을 우선적으로 활용할 것. 웹 접근 오류(403, NameResolutionError 등) 발생 시 다른 소스를 시도할 것.
+[2026-02-12 17:53:59] Agent: 지침: 텔레그램 메시지 한글 깨짐 문제 해결 완료. Python 스크립트 상단에 "# -*- coding: utf-8 -*-" 추가 및 메시지 전송 로직 확인.[2026-02-13 08:15:27] Agent: 지침: 코인 뉴스 추출 시, Google News RSS 피드('https://news.google.com/rss/search?q=cryptocurrency&hl=ko&gl=KR&ceid=KR:ko')를 활용하여 feedparser로 제목, 요약, 링크를 가져올 것. 요약에서 HTML 태그를 제거하고, python-docx로 워드 파일('코인_뉴스_새로운.docx')을 생성한 후, python-telegram-bot을 사용하여 텔레그램으로 전송할 것.
+[2026-02-13 08:20:31] Agent: 지침: 텔레그램으로 파일을 전송할 때는 'python-telegram-bot' 라이브러리를 사용하고, 제공된 bot_token('8301333087:AAFKluQQbgN_WmbmBh-Rgc6q0ccK2SrsnK8')과 chat_id('6598895953')를 활용하여 async def send_file_to_telegram 함수를 구현하고 asyncio.run으로 실행할 것. file_path는 'C:/Users/김인오/Desktop/코인_뉴스_새로운.docx'로 설정하고, 캡션은 '✅ 코인 뉴스 리포트 전송 완료! 😃'로 지정할 것.
+[2026-02-13 08:20:58] Agent: 지침: 텔레그램 봇 토큰 (Bot_id): '8301333087:AAFKluQQbgN_WmbmBh-Rgc6q0ccK2SrsnK8'
+[2026-02-13 08:20:58] Agent: 지침: 사용자 텔레그램 Chat ID (My_id): '6598895953'
+[2026-02-13 08:34:29] Agent: 지침: 매일 오전 8시에 코인 뉴스를 텔레그램으로 전송하는 스케줄러 코드 (daily_news_scheduler.py):
+```python
+
+```
+[2026-02-13 08:39:52] Agent: 지침: 서울 날씨 브리핑을 위해 OpenWeatherMap API를 사용할 것. API 키는 사용자로부터 발급받아 사용할 것이며, 'Current Weather Data' API를 활용할 것. API 키가 제공되면, 이를 사용하여 날씨 정보를 가져와 브리핑할 것.
+[2026-02-13 08:40:34] Agent: 지침: 사용자에게 작업 중인 소스 코드를 보내지 말고, 결과만 대답할 것.
+[2026-02-13 08:46:08] Agent: 지침: OpenWeatherMap API 키: 'bbb25c89cd9b3105df238c7cc25cf621'. 이 키를 사용하여 서울 날씨 정보를 가져올 것.
+[2026-02-13 12:29:27] Agent: 지침: 서울 날씨 브리핑 시, 'wttr.in' 개발자 전용 날씨 서비스 URL ('https://wttr.in/Seoul?format=3')을 활용할 것. 이 방식은 순수 텍스트를 반환하므로 'requests' 라이브러리를 사용하여 직접 가져올 수 있으며, JavaScript 렌더링이 필요 없어 안정적으로 현재 온도 및 날씨 상태를 추출할 수 있다. (실패 확률 0%에 가까움)
+[2026-02-13 12:31:28] Agent: 지침: 결과 메시지는 1번씩만 간결하게 출력할 것. 불필요한 반복 메시지를 사용하지 않는다.
+[2026-02-13 12:32:24] Agent: 지침: '작업중입니다.'와 같은 작업 진행 메시지를 사용자에게 보내지 말고, 최종 결과만 출력할 것.
+[2026-02-13 17:44:18] Agent: 지침: 서울 날씨 브리핑 시, OpenWeatherMap API ('http://api.openweathermap.org/data/2.5/weather?q=Seoul&appid=bbb25c89cd9b3105df238c7cc25cf621&units=metric&lang=kr')를 사용하여 날씨 정보를 가져올 것. API 키는 'bbb25c89cd9b3105df238c7cc25cf621'이며, 도시 이름은 'Seoul'로 설정할 것.
